@@ -51,6 +51,10 @@ body {
   margin-bottom: 0px;
   border: 1px solid black;
 }
+.collapsible-content ul {
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
 
 .person {
   margin-top: 5px;
