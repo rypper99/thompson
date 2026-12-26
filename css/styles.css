@@ -148,6 +148,35 @@ h1 {
 }
 /****************************************************************************
 
+html {
+  background-color: white;
+  font-family: Consolas;
+  font-size: 24px;
+}
+body {
+  margin: 0 auto;
+  padding: 0 20px 20px 20px;
+  border: 1px solid black;
+}
+.page-title {
+  background-color: rgb(187, 187, 247);
+  color: black;
+  text-align: center;
+  margin-top: 2px;
+	margin-bottom: 2px;
+  margin-left: 0px;
+  margin-right: 00px;
+  border: 1px solid black;
+  font-weight: bold;
+}
+h1 {
+  font-weight: bold;
+  margin-top: 5px;
+  margin-bottom: 0px;
+  background-color: black;
+  color: white;
+  font-size: 30px;
+}
 h2 {
   margin-top: 0px;
   margin-bottom: 0px;
@@ -177,14 +206,75 @@ p {
 table, th, td {
   border:0px solid black;
 }
+.page-header {
+  position: -webkit-sticky; 
+  position: sticky; 
+  background-color: grey;
+  top: 0px;
+}
+.page-title {
+  color:white;
+  background-color: blue;
+}
+.main {
+  margin-top: 15px; 
+}
+
+.collapsible-item {
+  margin-top: 5px;
+  margin-bottom: 0px;
+  color:black;
+  background-color: rgb(210, 230, 215);
+  border: 1px solid black;
+  font-size: 22px;
+  text-align: left;
+  font-weight: bold;
+}
+.collapsible-item:hover {
+  background-color: #555;
+  color: white;
+}
+.collapsible-content {
+  padding: 0 18px;
+  display: none;
+  overflow: hidden;
+  background-color: white;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  border: 1px solid black;
+}
+.collapsible-content p, .collapsible-content ul {
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+
+.navbar {
+  overflow: hidden;
+  background-color: rgb(247, 241, 241);
+  top: 0; 
+  width: 100%; 
+  text-align: right;
+  font-size: 20px;
+}
+
+
+.navbar a {
+  font-size: inherit;
+  float: left;
+  text-align: center;
+  text-decoration: none;
+}
 
 .navbar a:hover {
   background-color: red;
 }
+
 .navbar-dropdown {
   float: left;
   overflow: hidden;
 }
+
 .navbar-dropdown .navbar-dropbtn {
   font-size: inherit;
   outline: none;
@@ -197,14 +287,18 @@ table, th, td {
   font-family: inherit; 
   margin: 0; 
 }
+
 .navbar-dropdown:hover .navbar-dropbtn {
   background-color: red;
 }
+
 .navbar-dropdown-item-header {
   background-color: black;
   color: yellow;
   text-align: center;
 }
+
+
 .navbar-dropdown-content {
   display: none;
   position: absolute;
@@ -213,6 +307,8 @@ table, th, td {
   box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
   z-index: 1;
 }
+
+
 .navbar-dropdown-content a {
   float: none;
   color: black;
@@ -222,10 +318,15 @@ table, th, td {
   text-align: left;
   margin-top: 0px;
 	margin-bottom: 1px;
- }
+
+}
+
+
 .navbar-dropdown-content a:hover {
   background-color: #ddd;
 }
+
+
 .navbar-dropdown:hover .navbar-dropdown-content {
   display: block;
 }
@@ -235,6 +336,7 @@ table, th, td {
   width:100%;
   margin-top: 5px;
 }
+
 .fund-table caption {
   vertical-align:"bottom";
   background-color: white;
@@ -242,6 +344,7 @@ table, th, td {
   text-align: left;
   font-size: larger;
 }
+
 .fund-table a:link {
   background-color: transparent;
   text-decoration: none;
@@ -251,44 +354,23 @@ table, th, td {
   background-color: transparent;
   text-decoration: none;
   }
+
 .fund-table a:hover {
   color: red;
   background-color: transparent;
   text-decoration: underline;
 }
+
 .fund-table th {
   border:1px solid black;
   background-color: rgb(173, 168, 168);
   color: white;
 }
+
 .fund-table td {
   border:1px solid black;
 }
-.food {
-  display: grid;
-  grid-template-columns: 1fr;
-  background-color: #fcf7f7;
-  color: black;
-  text-align: left;
-  font-size: 20px;
-  margin-top: 5px;
-}
-.food-table caption {
-  vertical-align:"bottom";
-  background-color: yellow;
-  text-align: center;
-  font-weight: bold;
-}
-.food-table th {
-  border:1px solid black;
-  background-color: rgb(226, 218, 218);
-  text-align: center;
-}
-.food-table td {
-  border:1px solid black;
-  vertical-align: top;
-  text-align: center;
-}
+
 .links {
   border: 1px solid black;
   margin-top: 3px;
@@ -301,8 +383,9 @@ table, th, td {
   padding-bottom: 0px;
 }
 .button-header {
-  color: white;
-  background-color: black;
+  color: black;
+  background-color: white;
+  width: 200px;
 }
 .links a {
   text-decoration: none;
