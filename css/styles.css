@@ -56,6 +56,33 @@ body {
   margin-bottom: 0px;
 }
 
+.collapsible-item {
+  margin-top: 5px;
+  margin-bottom: 0px;
+  color:black;
+  background-color: rgb(210, 230, 215);
+  border: 1px solid black;
+  font-size: 15px;
+  width: 100%;
+  text-align: left;
+  font-weight: bold;
+}
+.collapsible-item:hover {
+  background-color: red;
+  color: white;
+}
+.collapsible-content {
+  padding: 0 18px;
+  display: none;
+  overflow: hidden;
+  background-color: white;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  border: 1px solid black;
+}
+
+
+
 .person {
   margin-top: 5px;
   margin-bottom: 0px;
