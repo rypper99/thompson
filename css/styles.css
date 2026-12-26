@@ -8,6 +8,54 @@ body {
   padding: 0 20px 20px 20px;
   /*border: 1px solid black;*/
 }
+
+.page-header {
+  /* position: -webkit-sticky; /* Safari */
+  /* position: sticky; */
+  /* background-color: white; */
+  top: 0px;
+}
+
+.page-title {
+  /* margin-top: 2px; */
+	/* margin-bottom: 2px; */
+  /* margin-left: 0px; */
+  /* margin-right: 00px; */
+  /* border: 1px solid black; */
+  color: green;
+  text-align: center;
+  font-weight: bold;
+}
+
+.collapsible-item {
+  margin-top: 5px;
+  margin-bottom: 0px;
+  color:black;
+  background-color: rgb(210, 230, 215);
+  border: 1px solid black;
+  font-size: 22px;
+  /*width: 100%;*/
+  text-align: left;
+  font-weight: bold;
+}
+.collapsible-item:hover {
+  background-color: #555;
+  color: white;
+}
+.collapsible-content {
+  padding: 0 18px;
+  display: none;
+  overflow: hidden;
+  background-color: white;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  border: 1px solid black;
+}
+.collapsible-content p, .collapsible-content ul {
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
 .person {
   margin-top: 5px;
   margin-bottom: 0px;
@@ -51,37 +99,6 @@ h1 {
   background-color: black;
   color: white;
   font-size: 30px;
-}
-/**********
-.page-header {
-  position: -webkit-sticky; 
-  position: sticky; 
-  background-color: grey;
-  top: 0px;
-  width: 100%;
-}
-.page-title {
-  color:white;
-  background-color: blue;
-}
-*******/
-
-.page-header {
-  /* position: -webkit-sticky; /* Safari */
-  /* position: sticky; */
-  /* background-color: white; */
-  top: 0px;
-}
-
-.page-title {
-  /* margin-top: 2px; */
-	/* margin-bottom: 2px; */
-  /* margin-left: 0px; */
-  /* margin-right: 00px; */
-  /* border: 1px solid black; */
-  color: green;
-  text-align: center;
-  font-weight: bold;
 }
 
 .feature {
@@ -138,34 +155,7 @@ h1 {
   color: red;
 }
 
-.collapsible-item {
-  margin-top: 5px;
-  margin-bottom: 0px;
-  color:black;
-  background-color: rgb(210, 230, 215);
-  border: 1px solid black;
-  font-size: 22px;
-  /*width: 100%;*/
-  text-align: left;
-  font-weight: bold;
-}
-.collapsible-item:hover {
-  background-color: #555;
-  color: white;
-}
-.collapsible-content {
-  padding: 0 18px;
-  display: none;
-  overflow: hidden;
-  background-color: white;
-  margin-top: 0px;
-  margin-bottom: 0px;
-  border: 1px solid black;
-}
-.collapsible-content p, .collapsible-content ul {
-  margin-top: 0px;
-  margin-bottom: 0px;
-}
+
 /****************************************************************************
 
 html {
