@@ -31,6 +31,15 @@ body {
   margin-top: 15px; /* Add a top margin to avoid content overlay */
 }
 
+h1 {
+  font-weight: bold;
+  margin-top: 5px;
+  margin-bottom: 0px;
+  background-color: black;
+  color: white;
+  font-size: 30px;
+}
+
 .collapsible-item {
   margin-top: 5px;
   margin-bottom: 0px;
@@ -96,14 +105,6 @@ body {
   padding-top: 0px;
 }
 
-h1 {
-  font-weight: bold;
-  margin-top: 5px;
-  margin-bottom: 0px;
-  background-color: black;
-  color: white;
-  font-size: 30px;
-}
 
 .feature {
   color: white;
