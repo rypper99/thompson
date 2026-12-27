@@ -38,6 +38,7 @@ h1 {
   background-color: black;
   color: white;
   font-size: 30px;
+  width: max-content;
 }
 h2 {
   font-weight: bold;
