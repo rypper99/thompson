@@ -27,6 +27,10 @@ body {
   font-weight: bold;
 }
 
+.main {
+  margin-top: 15px; 
+}
+
 .collapsible-item {
   margin-top: 5px;
   margin-bottom: 0px;
@@ -105,9 +109,7 @@ h1 {
   color: white;
   background-color: blue;
 }
-.main {
-  margin-top: 15px; 
-}
+
 .navbar {
   overflow: hidden;
   background-color: rgb(247, 241, 241);
