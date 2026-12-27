@@ -39,6 +39,39 @@ h1 {
   color: white;
   font-size: 30px;
 }
+h2 {
+  font-weight: bold;
+  margin-top: 5px;
+  margin-bottom: 0px;
+  background-color: rgb(239, 234, 234);
+  color: black;
+  font-size: 25px;
+}
+h3 {
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+h4 {
+	margin-top: 0px;
+	margin-bottom: 1px;
+}
+h5 {
+	margin-top: 0px;
+	margin-bottom: 1px;
+}
+h6 {
+	margin-top: 0px;
+	margin-bottom: 1px;
+}
+ul {
+  margin-top: 0px;
+}
+p {
+  color: black;
+}
+table, th, td {
+  border:0px solid black;
+}
 
 .collapsible-item {
   margin-top: 5px;
