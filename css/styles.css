@@ -73,6 +73,7 @@ table, th, td {
   border:0px solid black;
 }
 
+/* REQUIRES: ./scripts/collapsible-item.js */
 .collapsible-item {
   margin-top: 5px;
   margin-bottom: 0px;
